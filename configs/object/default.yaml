@@ -1,0 +1,7 @@
+﻿extends:
+  - ../base.yaml
+
+object:
+  normalization:
+    target_size: 1.0
+    scale_factor: 1.0

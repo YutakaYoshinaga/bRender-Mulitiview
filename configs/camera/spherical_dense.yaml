@@ -1,0 +1,13 @@
+﻿camera:
+  sampler:
+    mode: spherical_grid
+    azimuth_deg:
+      start: 0.0
+      end: 360.0
+      num: 36
+      endpoint: false
+    elevation_deg:
+      start: -45.0
+      end: 75.0
+      num: 9
+      endpoint: true

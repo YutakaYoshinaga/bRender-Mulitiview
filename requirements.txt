@@ -1,0 +1,9 @@
+﻿# Core runtime dependencies
+blenderproc>=2.6
+numpy>=1.24,<3
+Pillow>=10.0
+PyYAML>=6.0
+matplotlib>=3.8
+
+# Development / test
+pytest>=8.0

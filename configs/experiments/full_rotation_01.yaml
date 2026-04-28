@@ -1,0 +1,17 @@
+﻿extends:
+  - ../base.yaml
+  - ../camera/spherical_dense.yaml
+  - ../render/rgb_depth_normal.yaml
+
+run:
+  run_name: full_rotation_01
+
+camera:
+  sampler:
+    hemisphere: upper
+  radius_policy:
+    frame_fill_ratio: 0.70
+    safety_margin: 1.08
+
+render:
+  samples: 64

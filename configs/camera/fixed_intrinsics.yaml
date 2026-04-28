@@ -1,0 +1,7 @@
+﻿camera:
+  intrinsics:
+    mode: k_matrix
+    fx: 700.0
+    fy: 700.0
+    cx: 320.0
+    cy: 240.0

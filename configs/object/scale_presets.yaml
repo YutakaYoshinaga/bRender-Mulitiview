@@ -1,0 +1,13 @@
+﻿presets:
+  tiny:
+    object:
+      normalization:
+        scale_factor: 0.8
+  base:
+    object:
+      normalization:
+        scale_factor: 1.0
+  large:
+    object:
+      normalization:
+        scale_factor: 1.2

@@ -1,0 +1,5 @@
+﻿render:
+  outputs:
+    rgb: true
+    depth: true
+    normal: true

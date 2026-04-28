@@ -1,0 +1,46 @@
+﻿extends:
+  - ../base.yaml
+  - ../camera/spherical_sparse.yaml
+  - ../render/rgb_only.yaml
+
+run:
+  run_name: demo_spherical
+
+scene:
+  world_background_color: [1.0, 1.0, 1.0]
+  world_background_strength: 1.0
+
+object:
+  normalization:
+    scale_factor: 0.5
+  appearance:
+    colorize: true
+    base_color: [0.25, 0.70, 1.0, 1.0]
+    roughness: 0.35
+    metallic: 0.0
+
+camera:
+  sampler:
+    elevation_deg:
+      start: 0.0
+  radius_policy:
+    frame_fill_ratio: 0.72
+
+render:
+  gif:
+    enabled: true
+    fps: 12
+    loop: 0
+    outputs:
+      rgb: true
+      depth: true
+      normal: true
+  outputs:
+    mask: true
+    depth: true
+    normal: true
+
+annotation:
+  camera_plot:
+    enabled: true
+    only_upper_hemisphere: true

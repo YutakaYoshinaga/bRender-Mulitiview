@@ -1,0 +1,98 @@
+﻿run:
+  run_name: default_run
+  output_root: outputs/
+
+object:
+  object_path:  None  # Path to the object file (e.g., .obj, .ply). If None, a default primitive will be used.
+  merge_strategy: as_is
+  normalization:
+    origin_mode: bbox_center  # bbox_center | bottom_center
+    representative_metric: max_edge  # max_edge | height | diagonal
+    target_size: 1.0
+    scale_factor: 0.8
+  appearance:
+    colorize: false
+    base_color: [0.8, 0.8, 0.8, 1.0]
+    roughness: 0.4
+    metallic: 0.0
+
+scene:
+  use_world_background: true
+  world_background_strength: 1.0
+  world_background_color: [1.0, 1.0, 1.0]
+
+camera:
+  intrinsics:
+    mode: fov
+    fov_deg: 50.0
+  radius_policy:
+    mode: fit_by_metric
+    representative_metric: max_edge
+    frame_fill_ratio: 0.75
+    safety_margin: 1.05
+    distance_scale: 1.5
+  sampler:
+    mode: spherical_grid  # spherical_grid | horizontal_ring | fixed_elevation | random_sphere
+    azimuth_deg:
+      start: 0.0
+      end: 360.0
+      num: 12
+      endpoint: false
+    elevation_deg:
+      start: -30.0
+      end: 60.0
+      num: 4
+      endpoint: true
+    hemisphere: full  # full | upper
+    random_count: 32
+    random_seed: 42
+    fixed_elevation_deg: 15.0
+  look_at:
+    target: [0.0, 0.0, 0.0]
+    up: [0.0, 0.0, 1.0]
+
+lighting:
+  type: point
+  point:
+    location: [2.5, -2.0, 3.0]
+    energy: 700.0
+
+render:
+  width: 640
+  height: 480
+  samples: 32
+  outputs:
+    rgb: true
+    depth: false
+    normal: false
+    mask: false
+    hdf5: false
+  gif:
+    enabled: false
+    fps: 12
+    loop: 0
+    outputs:
+      rgb: true
+      depth: false
+      normal: false
+
+annotation:
+  preview:
+    enabled: true
+    font_size: 16
+    margin: 12
+    line_spacing: 4
+    text_color: [255, 255, 255]
+    background_color: [0, 0, 0, 128]
+  camera_plot:
+    enabled: false
+    only_upper_hemisphere: true
+    title: "Camera positions (hemisphere)"
+
+metadata:
+  write_frame_json: true
+  write_jsonl: true
+  write_csv: true
+
+reproducibility:
+  seed: 1234
