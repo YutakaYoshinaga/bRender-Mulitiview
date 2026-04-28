@@ -65,6 +65,9 @@ run:
 ### 4.4 レンダー角度を変更
 カメラ角度は `camera.sampler` を変更します（`configs/base.yaml` または実験yaml）。
 
+角度の見え方イメージ（カメラ配置例）:
+![Camera Positions](README_image/camera_positions.png)
+
 ```yaml
 camera:
   sampler:
