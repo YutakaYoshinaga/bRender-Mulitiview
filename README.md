@@ -66,7 +66,9 @@ run:
 カメラ角度は `camera.sampler` を変更します（`configs/base.yaml` または実験yaml）。
 
 角度の見え方イメージ（カメラ配置例）:
-![Camera Positions](README_image/camera_positions.png)
+<p align="center">
+  <img src="README_image/camera_positions.png" alt="Camera Positions" width="55%" />
+</p>
 
 ```yaml
 camera:
