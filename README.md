@@ -2,6 +2,11 @@
 
 BlenderProc を使って、`object_path` を指定するだけで球面視点の回転データセットを生成する研究向け基盤です。
 
+## Sample Outputs
+![RGB Sample](README_image/rotation_rgb.gif)
+![Depth Sample](README_image/rotation_depth.gif)
+![Normal Sample](README_image/rotation_normal.gif)
+
 ## 1. 特徴
 - BBOX 基準のカメラ距離決定で、異なるサイズの物体でも画角をそろえやすい
 - `raw RGB` と `preview overlay` を分離して保存
